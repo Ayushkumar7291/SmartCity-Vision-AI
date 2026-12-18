@@ -1,0 +1,11 @@
+
+opencv-python
+numpy
+pandas
+torch
+torchvision
+ultralytics
+streamlit
+plotly
+sqlalchemy
+pytest
